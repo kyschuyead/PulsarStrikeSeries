@@ -1,0 +1,24 @@
+{
+  "name": "pulsar-strike-series",
+  "version": "1.0.0",
+  "description": "Pulsar Strike Series - FHE-powered multi-matchup prediction game",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.cjs --network sepolia",
+    "test": "hardhat test",
+    "test:gas": "REPORT_GAS=true hardhat test",
+    "test:coverage": "hardhat coverage",
+    "test:watch": "hardhat test --watch"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin": "0.3.0-1",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "dotenv": "^16.4.0"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "^0.9.1",
+    "ethers": "^6.13.4",
+    "dotenv": "^16.4.5"
+  }
+}
